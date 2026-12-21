@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "sergei",
+  "version": "${version}",
+  "name": "Дядя Серёжа",
+  "description": "Добавляет крупного моба Дядю Серёжу, который появляется в деревнях.",
+  "authors": ["OpenAI"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["ru.example.sergei.SergeiMod"],
+    "client": ["ru.example.sergei.client.SergeiClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabric-api": ">=0.92.13"
+  }
+}
